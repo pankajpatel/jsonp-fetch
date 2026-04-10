@@ -1,0 +1,25 @@
+{
+  "name": "jsonp-fetch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "/dist/jsonp-fetch.js",
+  "scripts": {
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "build": "tsc",
+    "lint:github": "oxlint --format=github",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.26.0",
+  "devDependencies": {
+    "lint-staged": "^16.4.0",
+    "oxlint": "^1.59.0",
+    "typescript": "^6.0.2"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs}": "pnpm run lint"
+  }
+}
